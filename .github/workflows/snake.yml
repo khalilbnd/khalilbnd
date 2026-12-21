@@ -1,0 +1,38 @@
+name: Contribution snake
+
+# Draws the contribution graph as an animated snake in the khalilbnd.site
+# palette and publishes it to the `output` branch, which the README reads from.
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/snake.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#2bd0dc&color_dots=#1b1a18,#0b3a3d,#0d6168,#1a9aa4,#2bd0dc
+            dist/snake-light.svg?color_snake=#06717a&color_dots=#e8e4db,#bfe3e5,#7cc6cc,#2f9ea7,#06717a
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: Update contribution snake
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
