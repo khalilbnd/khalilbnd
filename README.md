@@ -23,7 +23,6 @@ I use AI tools daily in my own workflow, and my Master's thesis used LLMs to gen
 ### <samp>(02)</samp>&nbsp; Now
 
 - **Leading engineering at [Temacina](https://temacina.com)**, a B2B marketplace for international trade: architecture, the Next.js and Express stack, Jenkins CI/CD on Google Cloud.
-- **Building [Get Wasat](https://getwasat.com)**, a halal investment platform. I work on the React Native app and the Django APIs behind it.
 - **Maintaining [satim-node](https://github.com/khalilbnd/satim-node)**, an open-source SDK for Algeria's card payment gateway.
 - **Consulting at Elaris Solutions**, the studio I co-founded with partners.
 
@@ -52,9 +51,9 @@ A marketplace for international trade. I lead its engineering end to end, from a
 <td width="50%" valign="top">
 
 **[Get Wasat](https://getwasat.com)**&nbsp; <sub>FINTECH</sub><br>
-A platform for accessible, transparent, Sharia-compliant investing. I ship features from Django REST APIs to the React Native client, including iOS delivery.<br>
+A platform for accessible, transparent, Sharia-compliant investing. I shipped features from Django REST APIs to the React Native client, including iOS delivery.<br>
 <sub><samp>REACT NATIVE · EXPO · DJANGO · POSTGRESQL · GCP</samp></sub><br>
-<sub>Full-Stack Engineer · [getwasat.com](https://getwasat.com)</sub>
+<sub>Full-Stack Engineer, May–Dec 2026 · [getwasat.com](https://getwasat.com)</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -93,7 +92,7 @@ My Master's thesis that became my first startup: an English for Specific Purpose
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/journey-light.svg">
-  <img alt="Career timeline. Lead Software Engineer at Temacina, June 2026 to now. Full-Stack Engineer at Get Wasat, May 2026 to now. Senior Full-Stack Developer at CAMIO, June to December 2025. Full-Stack Developer at IZYA, October 2024 to October 2025. Full-Stack Developer at KIO Store, August 2022 to October 2024. Freelance and studio work with Elaris Solutions, September 2021 to now. M.Sc. Information Systems Engineering, Abdelhamid Ibn Badis University, 2024." src="assets/journey-dark.svg" width="100%">
+  <img alt="Career timeline. Lead Software Engineer at Temacina, June 2026 to now. Full-Stack Engineer at Get Wasat, May to December 2026. Senior Full-Stack Developer at CAMIO, June to December 2025. Full-Stack Developer at IZYA, October 2024 to October 2025. Full-Stack Developer at KIO Store, August 2022 to October 2024. Freelance and studio work with Elaris Solutions, September 2021 to now. M.Sc. Information Systems Engineering, Abdelhamid Ibn Badis University, 2024." src="assets/journey-dark.svg" width="100%">
 </picture>
 
 ### <samp>(05)</samp>&nbsp; Stack
@@ -106,8 +105,7 @@ My Master's thesis that became my first startup: an English for Specific Purpose
 <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind&theme=light"><img alt="React, Next.js, Redux, Tailwind CSS" src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind&theme=dark" height="40"></picture>
 </td></tr>
 <tr><td><samp>MOBILE</samp></td><td>
-<picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,apple,androidstudio&theme=light"><img alt="React Native, iOS, Android" src="https://skillicons.dev/icons?i=react,apple,androidstudio&theme=dark" height="40"></picture>
-&nbsp;<sub>React Native · Expo · App Store & Google Play releases</sub>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/mobile-light.svg"><img alt="React Native, Expo, App Store, Google Play" src="assets/mobile-dark.svg" height="40"></picture>
 </td></tr>
 <tr><td><samp>BACKEND</samp></td><td>
 <picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs,express,nestjs,django,fastapi,rabbitmq&theme=light"><img alt="Node.js, Express, NestJS, Django, FastAPI, RabbitMQ" src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django,fastapi,rabbitmq&theme=dark" height="40"></picture>
